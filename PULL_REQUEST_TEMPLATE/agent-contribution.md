@@ -1,8 +1,8 @@
 ## Agent Contribution Checklist
 
-**Agent:** [Name / platform]  
-**Session:** [Branch / session ID]  
-**Governed by:** ORG-DEV-OTOI-1.0.3  
+**Agent:** [Name / platform]
+**Session:** [Branch / session ID]
+**Governed by:** ORG-DEV-OTOI-1.0.3
 **Working repo:** [Repository name]
 
 ---
@@ -23,8 +23,8 @@
 ### Scope Declaration
 
 <!-- REQUIRED if this PR adds any new top-level directory or 15+ new files.
-     This repository does not currently include an automated `pr-scope-check`
-     workflow, so agents and reviewers must verify this section manually. -->
+     The `pr-scope-check` CI workflow will fail if a new top-level directory
+     is not mentioned somewhere in this PR description. -->
 
 - [ ] **No new top-level directories added** — OR each new directory is explicitly documented below
 - [ ] **Fewer than 15 new files added** — OR the large batch of additions is explained below
@@ -38,8 +38,9 @@ List every new top-level directory added and explain:
   - How it relates to the stated goal of the PR
 
 Example:
-  - `docs/runbooks/` — added for source-verified operational documentation;
-    contains concise setup and troubleshooting guides for maintainers.
+  - `agents-templates/` — copied in from JDUB1216/awesome-copilot as reference scaffolding
+    for the SOP automation workflows; provides the skill and instruction templates that the
+    new GitHub Actions workflows reference.
 
 If no new directories are added, write "None."
 -->
@@ -69,7 +70,6 @@ All commits in this PR follow: `[AGENT_NAME] type(scope): description`
 
 - [ ] Existing tests pass (or N/A — document why)
 - [ ] New tests added for new functionality (or N/A — document why)
-- [ ] Site build checked with `npm run build` or `npm run check` when touching `src/`, `public/`, `astro.config.mjs`, `package.json`, or `package-lock.json` (or N/A — document why)
 
 ---
 
